@@ -1,0 +1,36 @@
+{
+  "name": "starlight-copy-inline-code",
+  "version": "0.1.0",
+  "description": "A Starlight plugin that adds copy buttons to inline code elements",
+  "keywords": [
+    "starlight",
+    "astro",
+    "plugin",
+    "copy",
+    "inline-code",
+    "clipboard"
+  ],
+  "author": "RightStack",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rightstack/starlight-copy-inline-code"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./CopyInlineCode.astro": "./src/components/CopyInlineCode.astro"
+  },
+  "files": [
+    "src"
+  ],
+  "peerDependencies": {
+    "@astrojs/starlight": ">=0.21.0",
+    "astro": ">=4.0.0"
+  },
+  "devDependencies": {
+    "@astrojs/starlight": "^0.32.0",
+    "astro": "^5.0.0",
+    "typescript": "^5.0.0"
+  }
+}
